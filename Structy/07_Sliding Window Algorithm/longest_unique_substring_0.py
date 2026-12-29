@@ -1,3 +1,7 @@
+# longest unique substring --> solved using set
+# Write a function that takes in a string as an argument. The function should return the length of the longest 
+# substring that consists of only unique characters.
+
 def longest_unique_substring(s):
     longest = 0
     start = 0

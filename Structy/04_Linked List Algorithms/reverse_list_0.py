@@ -3,6 +3,14 @@ class Node:
         self.val = val
         self.next = None
 
+    def __str__(self):
+        values = []
+        current = self
+        while current is not None:
+            values.append(str(current.val))
+            current = current.next
+        return " -> ".join(values)
+
 
 def reverse_list(head):
     current = head
